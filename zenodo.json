@@ -4,5 +4,5 @@
   "main_tex": "tex/SpectralO27.tex",
   "zenodo_id": 19489296,
   "doi": "10.5281/zenodo.19489296",
-  "notes": "Version 2.1 no longer describes 2I as imposed structurally by spectral capacity, whose maximality claim SpectralCapacity 3.0 refutes; 2I enters as a supplied choice."
+  "notes": "Version 2.2 aligns its LPS sentence with SpectralAdmissibility 2.1: the LPS Cayley graphs form a separate family that does not extend Q8 ⊂ 2I ⊂ SU(2); their local limit is the (p+1)-regular tree."
 }
